@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Politique de confidentialité de Terranym</title>
-<meta name="description" content="Terranym ne collecte aucune donnée personnelle.">
+<meta name="description" content="Ce que Terranym garde de toi, ce que voient les autres joueurs, et comment tout effacer.">
 <style>
   :root { color-scheme: light dark; --bg: #fbfaf6; --fg: #23261f; --muted: #5d6356; --rule: #dcd9cf; --link: #2f6b3a; }
   @media (prefers-color-scheme: dark) { :root { --bg: #1a1c18; --fg: #e6e4dc; --muted: #a9ad9f; --rule: #3a3d35; --link: #8fc79a; } }
@@ -20,42 +20,73 @@
 <body>
 <main>
 <h1>Politique de confidentialité de Terranym</h1>
-<p class="date">Dernière mise à jour : 27 novembre 2026</p>
+<p class="date">Dernière mise à jour : 24 décembre 2026</p>
 
-<p>Terranym est une application pour apprendre le nom des fleurs, des arbres et des animaux à partir de photos. <strong>Elle ne collecte aucune donnée personnelle.</strong></p>
+<p>Terranym est une application pour apprendre le nom des fleurs, des arbres et des animaux à partir de photos. Pour jouer, tu te connectes avec ton compte Google ou Apple. <strong>L’application garde seulement ce qu’il faut pour retrouver ton compte et ta progression</strong>, et rien n’est revendu ni partagé.</p>
 
-<h2>Ce qui reste sur ton téléphone</h2>
-<p>Ta progression (scores, paliers débloqués, herbier, espèces à revoir) et tes réglages sont enregistrés sur ton téléphone uniquement. Ils ne sont envoyés nulle part. Désinstaller l’application les efface.</p>
+<h2>Ton compte</h2>
+<p>Tu te connectes avec Google, ou avec Apple sur iPhone. La connexion passe par Firebase Authentication, un service de Google. L’application reçoit alors :</p>
+<ul>
+<li>un identifiant de compte, qui ne veut rien dire en dehors de Terranym ;</li>
+<li>ton adresse e-mail, ou l’adresse relais qu’Apple crée si tu choisis de masquer la tienne. Elle sert seulement à te reconnaître : elle n’est ni affichée, ni utilisée pour t’écrire.</li>
+</ul>
+<p>Ton nom, la photo de ton compte Google ou Apple et tes contacts ne sont pas demandés.</p>
+
+<h2>Ton pseudo et ta progression</h2>
+<p>Tu choisis un pseudo. Il est <strong>public</strong> : d’autres joueurs pourront le voir, et il n’appartient qu’à toi. Choisis-en un qui ne permet pas de te reconnaître.</p>
+<p>Ta progression (points par espèce, bonus expert, paliers et régions débloqués, espèces enregistrées, espèces à revoir, quiz du jour déjà faits) est enregistrée sur ton téléphone, et une copie est envoyée dans la base de données Cloud Firestore de Google, sur des serveurs en Europe. C’est ce qui te permet de la retrouver sur un autre téléphone. Seul ton compte peut la lire.</p>
+<p>Tes préférences (fond, thème clair ou sombre, pack choisi, joueurs dont tu as masqué la photo) restent sur ton téléphone.</p>
+
+<h2>Le classement et tes amis</h2>
+<p>Pour le classement, ton pseudo est publié avec :</p>
+<ul>
+<li>pour chaque région où tu as joué, ton total de points, tes points du mois en cours et le plus haut palier atteint ;</li>
+<li>pour tes derniers quiz du jour faits à temps, ton nombre de bonnes réponses et ton temps ;</li>
+<li>ta photo de profil, en petit, si tu en as choisi une.</li>
+</ul>
+<p>Tous les joueurs connectés peuvent les voir, et retrouver ton pseudo par la recherche. Le reste de ta progression et ton adresse e-mail n’en font pas partie.</p>
+<p>Quand tu envoies une demande d’ami, le joueur concerné la voit, jusqu’à ce qu’il l’accepte ou la refuse, ou que tu l’annules. Une amitié n’est visible que par vous deux, et chacun peut y mettre fin à tout moment.</p>
+
+<h2>Ta photo de profil</h2>
+<p>Tu peux, si tu veux, ajouter une photo de profil dans les préférences : tu la choisis dans tes photos ou tu la prends avec l’appareil photo. L’application n’accède qu’à la photo que tu choisis, et à l’appareil photo seulement quand tu touches « Prendre une photo ».</p>
+<p>Cette photo est <strong>publique</strong> : les autres joueurs connectés la voient à côté de ton pseudo. Choisis-en une qui ne permet pas de te reconnaître, ou n’en mets pas : la première lettre de ton pseudo la remplace. Une photo ajoutée quand elle était encore privée le reste, tant que tu ne touches pas « La montrer aux autres joueurs ».</p>
+<p>Avant de quitter ton téléphone, la photo est recadrée en un petit carré, et ses métadonnées sont retirées : ni le lieu ni la date de la prise de vue ne sont envoyés. Elle est enregistrée sur ton téléphone et dans Cloud Firestore : une fois avec ta progression, pour la retrouver sur un autre téléphone, et une fois en plus petit, pour les autres joueurs.</p>
+<p>Tu peux la changer ou la retirer à tout moment dans les préférences. Les autres joueurs cessent alors de la voir.</p>
+<p>Si la photo ou le pseudo d’un joueur te gêne, touche-le dans le classement ou dans ta liste d’amis : tu peux masquer sa photo sur ton téléphone, et nous le signaler. Nous retirons les photos et les pseudos déplacés.</p>
 <p>Si la sauvegarde de ton téléphone est activée (Google ou iCloud), ces données peuvent en faire partie, comme celles de tes autres applications. Cette sauvegarde est liée à ton compte Google ou Apple : nous n’y avons pas accès.</p>
 
+<h2>Supprimer ton compte</h2>
+<p>Dans les préférences, « Supprimer mon compte » efface, après une confirmation de ton identité, ton compte, ton pseudo, ta photo de profil, ta progression, ta place dans le classement, tes amitiés et tes demandes d’ami en ligne, puis ce qui en reste sur ce téléphone. Avec Apple, l’accès de Terranym à ton identifiant Apple est aussi révoqué. C’est immédiat et définitif.</p>
+<p>« Se déconnecter » efface seulement ta progression du téléphone : elle reste sur ton compte, pour la prochaine connexion.</p>
+<p>Tu peux aussi demander la suppression par e-mail, à l’adresse de contact ci-dessous.</p>
+
 <h2>Ta position</h2>
-<p>L’application ne demande ta position que si tu touches « Utiliser ma position », et seulement une position approximative. Elle sert à proposer la région où tu te trouves : elle est comparée aux limites des régions sur ton téléphone, puis oubliée. Elle n’est ni enregistrée ni envoyée.</p>
-<p>Tu peux refuser. Tu choisis alors ta région dans la liste.</p>
+<p>L’application ne demande pas ta position et n’y a pas accès : tu choisis toi-même ta région, ou un pack, dans la liste.</p>
 
 <h2>Signaler un problème</h2>
-<p>« Signaler un problème », dans les réglages, et « Signaler une erreur sur cette fiche », sous l’explication d’une espèce, ouvrent ton application e-mail avec un message prérempli. Il indique la version de l’application, ton système (Android ou iOS), la région, le palier et le mode, et, depuis une explication, l’espèce et la photo concernées. Rien d’autre : ni tes scores, ni ta position, ni le modèle de ton téléphone.</p>
+<p>« Signaler un problème », dans les préférences, et « Signaler une erreur sur cette fiche », au pied de la fiche d’une espèce, ouvrent ton application e-mail avec un message prérempli. Il indique la version de l’application, ton système (Android ou iOS), le pack, le palier et le mode, et, depuis une fiche, l’espèce et la photo concernées. Rien d’autre : ni tes scores, ni ta position, ni le modèle de ton téléphone. « Signaler ce joueur » fait de même, avec le pseudo et l’identifiant du joueur signalé.</p>
 <p>Si aucune application e-mail ne s’ouvre, tu peux copier le message et l’envoyer toi-même depuis ta messagerie.</p>
 <p>Tu lis le message, tu le complètes, et c’est toi qui l’envoies, ou non. L’application elle-même n’envoie rien.</p>
 <p>Si tu l’envoies, ton message et ton adresse e-mail arrivent à l’adresse de contact ci-dessous. Ils servent uniquement à corriger le problème et à te répondre. Ils ne sont partagés avec personne, et tu peux demander leur effacement à tout moment.</p>
 
 <h2>Télécharger une région</h2>
-<p>Les textes de toutes les régions et les photos d’Alpes &amp; Jura sont inclus dans l’application, qui fonctionne sans connexion. Les photos des autres régions se téléchargent à part, quand tu choisis une de ces régions et touches « Télécharger ». C’est la seule raison pour laquelle l’application demande l’accès à Internet.</p>
-<p>Pendant le téléchargement, ton téléphone se connecte à GitHub, qui héberge les fichiers de photos. Comme n’importe quel site web, GitHub voit l’adresse IP de ton téléphone, selon sa propre politique de confidentialité. Rien d’autre n’est envoyé : ni identifiant, ni compte, ni rien de ta progression. Ensuite, la région se joue sans connexion.</p>
-<p>Tu peux supprimer les photos d’une région téléchargée dans les réglages.</p>
+<p>Les textes de toutes les régions et les photos d’Alpes &amp; Jura sont inclus dans l’application, qui fonctionne sans connexion. Les photos des autres régions se téléchargent à part, quand tu choisis une de ces régions et touches « Télécharger ».</p>
+<p>Pendant le téléchargement, ton téléphone se connecte à GitHub, qui héberge les fichiers de photos. Comme n’importe quel site web, GitHub voit l’adresse IP de ton téléphone, selon sa propre politique de confidentialité. Rien d’autre n’est envoyé à GitHub : ni identifiant, ni compte, ni rien de ta progression. Ensuite, la région se joue sans connexion.</p>
+<p>Tu peux supprimer les photos d’une région téléchargée dans ton profil, sous « Packs téléchargés ».</p>
 
 <h2>Achats</h2>
 <p>L’application peut proposer des espèces en plus, pour une région ou pour toutes. Le paiement passe entièrement par l’App Store ou Google Play : l’application ne voit ni ta carte, ni ton compte, ni ton adresse. Elle garde seulement, sur ton téléphone, la liste de ce que tu as acheté. « Restaurer mes achats » la redemande au store, par exemple sur un nouveau téléphone.</p>
 
 <h2>Ce que l’application ne fait pas</h2>
 <ul>
-<li>Pas de compte.</li>
+<li>Pas de connexion à des réseaux sociaux, pas d’accès à tes contacts.</li>
 <li>Pas de publicité.</li>
 <li>Pas de statistiques d’utilisation ni de traceurs.</li>
-<li>Aucune donnée partagée avec qui que ce soit.</li>
+<li>Aucune donnée vendue, ni partagée à des fins publicitaires.</li>
 </ul>
 
 <h2>Les enfants</h2>
-<p>Comme l’application ne collecte rien, elle ne collecte rien non plus sur les enfants.</p>
+<p>L’application s’adresse aux 13 ans et plus. Elle ne demande pas ton âge et ne cherche pas à collecter de données sur les enfants.</p>
 
 <h2>Les photos</h2>
 <p>Les photos viennent de Wikimedia Commons, sous licences libres. Leur auteur et leur licence sont indiqués sous chaque photo et dans les crédits de l’application.</p>
